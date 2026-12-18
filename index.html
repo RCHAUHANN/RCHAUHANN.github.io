@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rashi Chauhan portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of a junior Unity developer working on games and digital twins. Visitors browse featured projects such as a VR safety-training simulation and Unity games, read about work experience, skills and education, and find contact links. Bold cobalt hero with an illustrated isometric VR factory scene and illustrated project covers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0f24);--soft:light-dark(#f1f3ff,#151a3a);--ink:light-dark(#11142b,#eef0ff);--mute:light-dark(#4a5070,#a9afd6);--line:light-dark(#dde1f5,#262c55);--co:#1e4252;--lime:#a6e8cc}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor}
+.btn.solid{background:var(--lime);color:#11142b;border-color:var(--lime)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--co);color:#fff}
+nav{display:flex;align-items:center;gap:20px;min-height:68px}
+nav .me{font-family:Sora,sans-serif;font-weight:700;font-size:18px;text-decoration:none;margin-right:auto}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-weight:500;opacity:.9}
+nav .links a:hover{opacity:1;text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(24px,5vw,56px) 0 clamp(40px,6vw,80px)}
+.hero p.role{font-weight:600;color:var(--lime);margin:0 0 14px;font-size:17px}
+.hero h1{font-size:clamp(38px,5.4vw,60px);margin-bottom:20px}
+.hero p.lead{font-size:18px;max-width:34em;margin:0 0 28px;color:#e3e7ff}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:28px 0 0;padding:0;list-style:none;font-size:14px;color:#cfd5ff}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.hero .art{order:-1;max-width:520px}nav .links{display:none}}
+</style>
+<header class="top">
+ <div class="wrap">
+  <nav>
+   <a class="me" href="#">Rashi Chauhan</a>
+   <div class="links"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  </nav>
+  <div class="hero">
+   <div>
+    <p class="role">Unity developer · Games &amp; digital twins</p>
+    <h1>I build real-time 3D worlds people can learn and play in.</h1>
+    <p class="lead">Game Development graduate from Metropolia UAS (2026). I built a VR safety-training simulation as my thesis and developed Unity features in Nokia's digital twin team.</p>
+    <div class="cta"><a class="btn solid" href="#work">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+    <ul class="facts"><li>Helsinki, Finland</li><li>Open to Finland, the Netherlands &amp; remote in Europe</li></ul>
+   </div>
+   <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 600 470" role="img">
+     <defs>
+      <linearGradient id="fl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6276"/><stop offset="1" stop-color="#173442"/></linearGradient>
+     </defs>
+     <!-- floor -->
+     <polygon points="300,120 560,270 300,420 40,270" fill="url(#fl)"/>
+     <g stroke="#3f7a90" stroke-width="1">
+      <line x1="352" y1="150" x2="92" y2="300"/><line x1="404" y1="180" x2="144" y2="330"/><line x1="456" y1="210" x2="196" y2="360"/><line x1="508" y1="240" x2="248" y2="390"/>
+      <line x1="248" y1="150" x2="508" y2="300"/><line x1="196" y1="180" x2="456" y2="330"/><line x1="144" y1="210" x2="404" y2="360"/><line x1="92" y1="240" x2="352" y2="390"/>
+     </g>
+     <!-- conveyor -->
+     <polygon points="130,262 300,164 350,193 180,291" fill="#12303d"/>
+     <polygon points="180,291 350,193 350,205 180,303" fill="#0b232d"/>
+     <polygon points="130,262 180,291 180,303 130,274" fill="#183a49"/>
+     <g fill="#a6e8cc"><circle cx="160" cy="268" r="3"/><circle cx="200" cy="245" r="3"/><circle cx="240" cy="222" r="3"/><circle cx="280" cy="199" r="3"/><circle cx="320" cy="176" r="3"/></g>
+     <!-- crates -->
+     <g>
+      <polygon points="200,226 226,211 252,226 226,241" fill="#ffb547"/><polygon points="200,226 226,241 226,268 200,253" fill="#e08a1c"/><polygon points="226,241 252,226 252,253 226,268" fill="#c27312"/>
+      <polygon points="262,190 284,177 306,190 284,203" fill="#ffb547"/><polygon points="262,190 284,203 284,226 262,213" fill="#e08a1c"/><polygon points="284,203 306,190 306,213 284,226" fill="#c27312"/>
+     </g>
+     <!-- spill hazard -->
+     <ellipse cx="400" cy="320" rx="46" ry="20" fill="#ff5a4f" opacity=".9"/>
+     <ellipse cx="392" cy="316" rx="20" ry="8" fill="#ff8a80"/>
+     <!-- robot arm -->
+     <g>
+      <ellipse cx="430" cy="236" rx="26" ry="13" fill="#12303d"/>
+      <rect x="420" y="170" width="20" height="66" rx="6" fill="#e9ecff"/>
+      <rect x="420" y="150" width="78" height="18" rx="9" fill="#e9ecff" transform="rotate(-18 430 160)"/>
+      <circle cx="430" cy="170" r="11" fill="#a6e8cc"/>
+      <path d="M494 128 l10 18 M494 128 l-6 20" stroke="#e9ecff" stroke-width="6" stroke-linecap="round"/>
+     </g>
+     <!-- hazard marker -->
+     <g transform="translate(400 250)">
+      <line x1="0" y1="0" x2="0" y2="58" stroke="#fff" stroke-width="2" stroke-dasharray="4 4"/>
+      <polygon points="0,-34 30,16 -30,16" fill="#a6e8cc" stroke="#11142b" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="-3" y="-16" width="6" height="18" rx="2" fill="#11142b"/><circle cx="0" cy="8" r="3.5" fill="#11142b"/>
+     </g>
+     <!-- worker -->
+     <g transform="translate(150 330)">
+      <ellipse cx="0" cy="30" rx="18" ry="7" fill="#12303d"/>
+      <rect x="-10" y="-6" width="20" height="36" rx="8" fill="#ffb547"/>
+      <circle cx="0" cy="-16" r="11" fill="#f3c9a8"/>
+      <path d="M-13 -18 a13 13 0 0 1 26 0 z" fill="#a6e8cc"/>
+     </g>
+     <!-- VR UI panel -->
+     <g transform="translate(36 60)">
+      <rect width="196" height="94" rx="14" fill="#ffffff" opacity=".96"/>
+      <text x="16" y="30" font-family="Sora,sans-serif" font-weight="700" font-size="16" fill="#11142b">Hazards found</text>
+      <rect x="16" y="46" width="164" height="10" rx="5" fill="#dde1f5"/>
+      <rect x="16" y="46" width="98" height="10" rx="5" fill="#1e4252"/>
+      <text x="16" y="80" font-family="Inter,sans-serif" font-size="13" fill="#4a5070">3 of 5 · Spill near arm</text>
+     </g>
+     <!-- headset view corners -->
+     <g stroke="#a6e8cc" stroke-width="5" fill="none" stroke-linecap="round">
+      <path d="M14 40 v-26 h26"/><path d="M586 40 v-26 h-26"/><path d="M14 430 v26 h26"/><path d="M586 430 v26 h-26"/>
+     </g>
+     <!-- controller ray -->
+     <line x1="540" y1="450" x2="410" y2="320" stroke="#a6e8cc" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+     <circle cx="410" cy="320" r="6" fill="#a6e8cc"/>
+    </svg>
+   </div>
+  </div>
+ </div>
+</header>
+
+<style>
+.feat{padding:clamp(48px,7vw,96px) 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:28px}
+.sec-head p{margin:0;color:var(--mute);max-width:36em}
+.thesis{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-radius:24px;overflow:hidden;background:var(--soft)}
+.thesis .pic{background:#173442;display:flex;align-items:center}
+.thesis .pic svg{width:100%;height:auto;display:block}
+.thesis .txt{padding:clamp(22px,3.5vw,44px)}
+.thesis .kicker{font-weight:600;color:var(--co);margin:0 0 8px}
+:root[data-theme=dark] .thesis .kicker{color:var(--lime)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .thesis .kicker{color:var(--lime)}}
+.thesis h3{font-size:clamp(26px,3vw,36px);margin-bottom:14px}
+.thesis ul.pts{padding-left:20px;margin:16px 0 20px}
+.thesis ul.pts li{margin-bottom:8px}
+.thesis .grade{display:inline-block;background:var(--lime);color:#11142b;font-weight:700;border-radius:8px;padding:2px 10px;font-size:14px}
+@media(max-width:860px){.thesis{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="feat" id="work">
+ <div class="wrap">
+  <div class="sec-head"><h2>Featured project</h2><p>My bachelor's thesis, where games and industrial simulation meet.</p></div>
+  <article class="thesis">
+   <div class="pic" aria-hidden="true">
+    <svg viewBox="0 0 640 420">
+     <rect width="640" height="420" fill="#173442"/>
+     <circle cx="320" cy="210" r="170" fill="#1e4252"/>
+     <!-- headset -->
+     <g transform="translate(320 200)">
+      <rect x="-170" y="-70" width="340" height="140" rx="60" fill="#eef0ff"/>
+      <rect x="-150" y="-52" width="135" height="104" rx="44" fill="#11142b"/>
+      <rect x="15" y="-52" width="135" height="104" rx="44" fill="#11142b"/>
+      <path d="M-20 52 q20 -26 40 0" fill="#eef0ff"/>
+      <rect x="-200" y="-18" width="32" height="36" rx="10" fill="#c7ccef"/>
+      <rect x="168" y="-18" width="32" height="36" rx="10" fill="#c7ccef"/>
+      <!-- left lens scene -->
+      <g transform="translate(-82 6)">
+       <polygon points="0,-24 52,6 0,36 -52,6" fill="#2f6276"/>
+       <polygon points="-14,0 0,-8 14,0 0,8" fill="#ffb547"/>
+       <polygon points="18,-30 38,4 -2,4" fill="#a6e8cc" transform="translate(4 0)"/>
+      </g>
+      <!-- right lens scene -->
+      <g transform="translate(82 6)">
+       <polygon points="0,-24 52,6 0,36 -52,6" fill="#2f6276"/>
+       <ellipse cx="10" cy="12" rx="18" ry="7" fill="#ff5a4f"/>
+       <circle cx="-18" cy="-4" r="8" fill="#a6e8cc"/>
+      </g>
+     </g>
+     <!-- floating labels -->
+     <g font-family="Inter,sans-serif" font-size="15" font-weight="600">
+      <rect x="40" y="40" width="150" height="38" rx="19" fill="#a6e8cc"/><text x="60" y="65" fill="#11142b">Find the hazard</text>
+      <rect x="440" y="340" width="160" height="38" rx="19" fill="#ffffff"/><text x="460" y="365" fill="#11142b">Live feedback ✓</text>
+     </g>
+    </svg>
+   </div>
+   <div class="txt">
+    <p class="kicker">Bachelor's thesis · 11/2025 – 04/2026</p>
+    <h3>Safety Ops VR</h3>
+    <p>A VR safety-training prototype set in a simulated factory. Trainees walk the floor, spot workplace hazards and fix them, and the simulation gives feedback as they go.</p>
+    <ul class="pts">
+     <li>Designed interactive scenarios for hazard recognition and corrective actions, with real-time feedback.</li>
+     <li>Solved VR-specific problems: render-pipeline glow on objects, readable in-world UI text, and getting real-world scale right.</li>
+     <li>Cut an over-large scope early into achievable targets and delivered a working prototype.</li>
+    </ul>
+    <ul class="tags"><li>Unity</li><li>C#</li><li>VR / XR</li><li>Simulation</li><li>UI</li></ul>
+    <p style="margin:18px 0 0"><span class="grade">Grade 4/5 · Very good</span></p>
+   </div>
+  </article>
+ </div>
+</section>
+
+<style>
+.games{background:var(--soft);padding:clamp(48px,7vw,96px) 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.card{background:var(--bg);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card svg{width:100%;height:auto;display:block}
+.card .body{padding:22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card .meta{font-size:14px;color:var(--mute);margin:0}
+.card h3{font-size:24px}
+.card p{margin:0}
+.card .go{display:flex;flex-wrap:wrap;gap:14px;margin-top:auto;padding-top:6px}
+.card .go a{font-weight:600;color:var(--co);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+:root[data-theme=dark] .card .go a{color:var(--lime)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .card .go a{color:var(--lime)}}
+.card .go a:hover{text-decoration:underline}
+</style>
+<section class="games" aria-labelledby="g-h">
+ <div class="wrap">
+  <div class="sec-head"><h2 id="g-h">Games</h2><p>Gameplay systems I've designed and programmed, from player controls to enemy waves.</p></div>
+  <div class="grid">
+
+   <article class="card">
+    <svg viewBox="0 0 400 230" aria-hidden="true">
+     <rect width="400" height="230" fill="#ff7a3d"/>
+     <circle cx="300" cy="80" r="44" fill="#ffd34a"/>
+     <path d="M0 150 h40 v-40 h30 v-26 h26 v66 h30 v-50 h34 v50 h40 v-70 h30 v70 h36 v-36 h40 v36 h40 v-60 h54 v140 h-400z" fill="#7a1f2a"/>
+     <rect y="176" width="400" height="54" fill="#3a0f1c"/>
+     <g fill="#11142b">
+      <g transform="translate(90 152)"><circle r="9"/><rect x="-7" y="8" width="14" height="24" rx="4"/><rect x="5" y="12" width="20" height="5" rx="2"/></g>
+      <g transform="translate(150 158)"><circle r="8"/><rect x="-6" y="7" width="12" height="20" rx="4"/><rect x="4" y="10" width="18" height="5" rx="2"/></g>
+      <g transform="translate(320 150)"><circle r="10"/><rect x="-8" y="9" width="16" height="26" rx="4"/><rect x="-26" y="13" width="20" height="5" rx="2"/></g>
+     </g>
+     <g transform="translate(230 170)"><circle r="12" fill="#a6e8cc"/><rect x="-10" y="11" width="20" height="30" rx="5" fill="#1e4252"/></g>
+     <g stroke="#fff" stroke-width="3" fill="none"><circle cx="300" cy="162" r="16"/><path d="M300 140v10M300 174v10M278 162h10M312 162h10"/></g>
+     <rect x="16" y="16" width="100" height="30" rx="15" fill="#11142b"/><text x="34" y="37" font-family="Sora,sans-serif" font-weight="700" font-size="15" fill="#a6e8cc">WAVE 3</text>
+    </svg>
+    <div class="body">
+     <p class="meta">3D third-person shooter · 03/2024 – 05/2024</p>
+     <h3>Zombieland</h3>
+     <p>Survive waves of zombies across missions. I programmed the player controls, mission objectives, level progression and the enemy-spawning system behind the wave-based combat.</p>
+     <ul class="tags"><li>Unity</li><li>C#</li><li>Gameplay</li><li>AI spawning</li></ul>
+     <div class="go"><a href="https://rashiii.itch.io/zombieland">Play on itch.io →</a><a href="https://github.com/RCHAUHANN/Zombieland">Code on GitHub →</a></div>
+    </div>
+   </article>
+
+   <article class="card">
+    <svg viewBox="0 0 400 230" aria-hidden="true">
+     <rect width="400" height="230" fill="#0c0f24"/>
+     <g fill="#fff"><circle cx="30" cy="30" r="1.6"/><circle cx="90" cy="70" r="1.2"/><circle cx="150" cy="22" r="1.8"/><circle cx="240" cy="50" r="1.2"/><circle cx="330" cy="26" r="1.6"/><circle cx="370" cy="90" r="1.2"/><circle cx="60" cy="190" r="1.4"/><circle cx="200" cy="200" r="1.2"/><circle cx="360" cy="200" r="1.8"/><circle cx="120" cy="130" r="1"/></g>
+     <circle cx="330" cy="170" r="70" fill="#1e4252"/><path d="M262 160 q68 -30 136 4" stroke="#3f7a90" stroke-width="6" fill="none"/>
+     <g fill="#6b5a4a"><circle cx="90" cy="60" r="22"/><circle cx="250" cy="110" r="14"/><circle cx="60" cy="170" r="12"/></g>
+     <g fill="#4e4134"><circle cx="84" cy="54" r="5"/><circle cx="98" cy="68" r="4"/><circle cx="254" cy="106" r="3"/></g>
+     <g transform="translate(170 140) rotate(-18)">
+      <path d="M-40 0 L30 -14 L44 0 L30 14 Z" fill="#eef0ff"/>
+      <path d="M-20 -6 L-36 -30 L0 -9 Z M-20 6 L-36 30 L0 9 Z" fill="#1e4252"/>
+      <ellipse cx="18" cy="0" rx="10" ry="5" fill="#5ad1ff"/>
+      <path d="M-40 -5 L-70 0 L-40 5 Z" fill="#ffb547"/>
+     </g>
+     <g transform="translate(300 60)"><rect x="-14" y="-14" width="28" height="28" rx="6" fill="#a6e8cc" transform="rotate(20)"/><circle r="26" fill="none" stroke="#a6e8cc" stroke-width="2" opacity=".5"/></g>
+     <g transform="translate(190 50)"><circle r="10" fill="#ff5a4f"/><rect x="-16" y="-2" width="32" height="4" fill="#ff5a4f"/></g>
+    </svg>
+    <div class="body">
+     <p class="meta">3D space game · 10/2023 – 12/2023</p>
+     <h3>Galaxy Glider</h3>
+     <p>Pilot a glider through space, collecting loot packs while dodging asteroids and enemy droids. I built the movement, collisions, enemy behaviour and dynamic animations.</p>
+     <ul class="tags"><li>Unity</li><li>C#</li><li>Physics</li><li>Animation</li></ul>
+     <div class="go"><a href="https://rashiii.itch.io/galaxy-glider">Play in browser →</a></div>
+    </div>
+   </article>
+
+   <article class="card">
+    <svg viewBox="0 0 400 230" aria-hidden="true">
+     <rect width="400" height="230" fill="#ffffff"/>
+     <rect y="92" width="400" height="46" fill="#002f6c"/>
+     <rect x="110" width="46" height="230" fill="#002f6c"/>
+     <g font-family="Sora,sans-serif" font-weight="700">
+      <g transform="translate(200 24)"><rect width="168" height="52" rx="14" fill="#a6e8cc"/><text x="18" y="34" font-size="22" fill="#11142b">Hei!</text></g>
+      <g transform="translate(24 152)"><rect width="150" height="56" rx="14" fill="#1e4252"/><text x="18" y="36" font-size="22" fill="#fff">kissa</text></g>
+      <g transform="translate(214 152)"><rect width="160" height="56" rx="14" fill="#eef0f8" stroke="#11142b" stroke-width="2"/><text x="18" y="36" font-size="22" fill="#11142b">= cat ✓</text></g>
+     </g>
+     <path d="M174 180 h34" stroke="#11142b" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+    <div class="body">
+     <p class="meta">Browser game · Godot</p>
+     <h3>Finnish Language Game</h3>
+     <p>A game for learning Finnish, made in Godot and playable right in the browser.</p>
+     <ul class="tags"><li>Godot</li><li>HTML5</li><li>Educational</li><li>Language learning</li></ul>
+     <div class="go"><a href="https://rashiii.itch.io/languagegame">Play in browser →</a></div>
+    </div>
+   </article>
+
+   <article class="card">
+    <svg viewBox="0 0 400 230" aria-hidden="true">
+     <rect width="400" height="230" fill="#7fd3ff"/>
+     <circle cx="200" cy="300" r="190" fill="#2e9e5b"/>
+     <path d="M60 170 q40 -30 90 -8 q30 14 60 -6 q40 -24 90 2 q30 14 60 -4 v76 h-300z" fill="#3cb96d"/>
+     <path d="M120 200 q30 -22 70 -6 M230 196 q30 -18 70 0" stroke="#2a8a50" stroke-width="6" fill="none" stroke-linecap="round"/>
+     <g fill="#fff" opacity=".92"><ellipse cx="70" cy="50" rx="36" ry="13"/><ellipse cx="92" cy="42" rx="22" ry="13"/><ellipse cx="320" cy="72" rx="40" ry="14"/><ellipse cx="300" cy="62" rx="22" ry="13"/></g>
+     <path d="M40 140 C 110 60, 190 120, 250 70" stroke="#fff" stroke-width="3" stroke-dasharray="6 8" fill="none" stroke-linecap="round"/>
+     <g transform="translate(262 62) rotate(-22)">
+      <polygon points="0,0 -58,-14 -40,4" fill="#ffffff"/>
+      <polygon points="0,0 -40,4 -50,22" fill="#d9e2ff"/>
+      <polygon points="-40,4 -46,12 -36,10" fill="#1e4252"/>
+     </g>
+     <g transform="translate(330 150) rotate(-30)"><path d="M0 0 c-26 -4 -40 -26 -30 -46 c22 2 38 22 30 46z" fill="#a6e8cc"/><path d="M0 0 l-22 -34" stroke="#2a8a50" stroke-width="3"/></g>
+    </svg>
+    <div class="body">
+     <p class="meta">Browser game · 05/2023</p>
+     <h3>Sus(plain)bility</h3>
+     <p>A browser-based educational game with a Python back end, a JavaScript front end and a MySQL database.</p>
+     <ul class="tags"><li>Python</li><li>JavaScript</li><li>MySQL</li><li>HTML / CSS</li></ul>
+     <div class="go"><a href="https://github.com/JoonJR/SUS-PLANE-ABILITY">Code on GitHub →</a></div>
+    </div>
+   </article>
+
+  </div>
+ </div>
+</section>
+
+<style>
+.exp{padding:clamp(48px,7vw,96px) 0}
+.jobs{display:grid;gap:18px}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px 32px;padding:26px 0;border-top:2px solid var(--line)}
+.job:first-child{border-top:0}
+.job .when{color:var(--mute);font-size:15px;margin:0}
+.job .when b{display:block;color:var(--ink);font-family:Sora,sans-serif;font-size:19px;margin-bottom:4px}
+.job h3{font-size:22px;margin-bottom:8px}
+.job ul{margin:8px 0 14px;padding-left:20px}
+.job li{margin-bottom:6px}
+.job.hl{background:var(--co);color:#fff;border-radius:22px;padding:28px;border:0}
+.job.hl .when,.job.hl .when b{color:#fff}
+.job.hl .tags li{background:rgba(255,255,255,.16);color:#fff}
+.mini{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 14px}
+.mini span{background:#fff;color:#11142b;border-radius:16px 16px 16px 4px;padding:8px 14px;font-size:14px;font-weight:500}
+.mini span.ptt{background:var(--lime);border-radius:999px}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr);gap:8px}}
+</style>
+<section class="exp" id="experience">
+ <div class="wrap">
+  <div class="sec-head"><h2>Experience</h2><p>Professional work alongside my studies.</p></div>
+  <div class="jobs">
+   <div class="job hl">
+    <p class="when"><b>Nokia</b>Innovation Garage, Espoo<br>01/2026 – 04/2026</p>
+    <div>
+     <h3>Digital Twin Intern</h3>
+     <div class="mini" aria-hidden="true"><span>Hi! What would you like to know?</span><span class="ptt">● Hold to talk</span></div>
+     <ul>
+      <li>Engineered features in C# for a Unity-based AI Consultant application in Nokia's digital twin team.</li>
+      <li>Integrated push-to-talk voice input and chat-bubble dialogue into the AI agent.</li>
+      <li>Built new UI elements inside an existing codebase, working with Git alongside engineers from different disciplines.</li>
+     </ul>
+     <ul class="tags"><li>Unity</li><li>C#</li><li>Digital twins</li><li>Git</li></ul>
+    </div>
+   </div>
+   <div class="job">
+    <p class="when"><b>DeepCap Protocol</b>Espoo<br>04/2025 – 07/2025</p>
+    <div>
+     <h3>Software Development Intern</h3>
+     <ul>
+      <li>Developed an investment application with a FlutterFlow front end and Supabase back end.</li>
+      <li>Contributed to core features and administered database operations.</li>
+     </ul>
+     <ul class="tags"><li>FlutterFlow</li><li>Supabase</li><li>SQL</li></ul>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.about{background:var(--soft);padding:clamp(48px,7vw,96px) 0}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.ab p{margin:0 0 14px;font-size:17px;max-width:34em}
+.skills{display:grid;gap:18px}
+.skills h3{font-size:16px;font-family:Inter,sans-serif;font-weight:600;color:var(--mute);margin-bottom:8px}
+.skills .tags li{background:var(--bg);color:var(--ink);font-size:14px;padding:6px 12px}
+.edu{margin-top:26px;padding:22px;border-radius:18px;background:var(--bg)}
+.edu h3{font-size:20px;margin-bottom:6px}
+.edu p{font-size:15px;color:var(--mute);margin:0 0 12px}
+.score{display:flex;flex-wrap:wrap;gap:8px}
+.score span{font-size:14px;font-weight:600;padding:4px 10px;border-radius:8px;background:var(--soft)}
+.score span b{color:var(--co)}
+@media(max-width:820px){.ab{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about" id="about">
+ <div class="wrap ab">
+  <div>
+   <h2 style="margin-bottom:22px">About me</h2>
+   <p>I'm a Unity and C# developer who likes the point where games meet the real world. The same real-time tech that makes a game feel right can train people safely or let engineers test a machine before it exists, and that's the work I want to do.</p>
+   <p>I've worked across gameplay programming, UI and VR, in Unity, Unreal and Godot. I pick up new codebases quickly, scope work realistically and finish what I start.</p>
+   <p>I'm based in Helsinki and work fully in English. I'm looking for a junior role in game development, digital twins, simulation and training, or AR/VR.</p>
+   <div class="edu">
+    <h3>B.Eng. Information Technology, Game Development</h3>
+    <p>Metropolia University of Applied Sciences, Finland · 2022 – 2026 · 240 ECTS</p>
+    <div class="score"><span>Game Mathematics <b>5/5</b></span><span>Software 2 <b>5/5</b></span><span>Advanced C++ <b>4/5</b></span><span>Data Structures &amp; Algorithms <b>4/5</b></span><span>Thesis <b>4/5</b></span></div>
+   </div>
+  </div>
+  <div class="skills">
+   <div><h3>Game engines</h3><ul class="tags"><li>Unity (2D, 3D, XR/VR)</li><li>Unreal Engine</li><li>Godot</li></ul></div>
+   <div><h3>Languages</h3><ul class="tags"><li>C#</li><li>C++</li><li>C</li><li>Python</li><li>Java</li><li>JavaScript</li><li>SQL</li><li>HTML / CSS</li></ul></div>
+   <div><h3>Focus areas</h3><ul class="tags"><li>Gameplay programming</li><li>UI</li><li>VR / XR</li><li>Digital twins</li><li>Simulation</li></ul></div>
+   <div><h3>Tools</h3><ul class="tags"><li>Git</li><li>AWS</li><li>FlutterFlow</li><li>Supabase</li></ul></div>
+   <div><h3>Certification</h3><ul class="tags"><li>AWS Academy Graduate</li></ul></div>
+   <div><h3>Spoken languages</h3><ul class="tags"><li>English · native</li><li>Hindi · native</li><li>Finnish · elementary</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.contact{background:var(--co);color:#fff;padding:clamp(56px,8vw,104px) 0 36px}
+.contact h2{font-size:clamp(34px,5vw,56px);margin-bottom:16px}
+.contact p{font-size:18px;color:#e3e7ff;margin:0 0 28px;max-width:34em}
+.clinks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.clinks a{display:block;padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.1);text-decoration:none}
+.clinks a:hover{background:rgba(255,255,255,.18)}
+.clinks a.mail{background:var(--lime);color:#11142b}
+.clinks small{display:block;font-size:13px;opacity:.8;margin-bottom:2px}
+.clinks strong{font-size:16px;overflow-wrap:anywhere}
+.foot{margin-top:56px;font-size:14px;color:#cfd5ff}
+</style>
+<footer class="contact" id="contact">
+ <div class="wrap">
+  <h2>Let's build something.</h2>
+  <p>I'm open to junior roles in Finland, the Netherlands and remote across Europe. The quickest way to reach me is email.</p>
+  <div class="clinks">
+   <a class="mail" href="mailto:rashii.chauhan2002@gmail.com"><small>Email</small><strong>rashii.chauhan2002@gmail.com</strong></a>
+   <a href="https://www.linkedin.com/in/rashii-chauhan/"><small>LinkedIn</small><strong>in/rashii-chauhan</strong></a>
+   <a href="https://github.com/RCHAUHANN"><small>GitHub</small><strong>RCHAUHANN</strong></a>
+   <a href="https://rashiii.itch.io/"><small>Playable games</small><strong>rashiii.itch.io</strong></a>
+  </div>
+  <p class="foot">© 2026 Rashi Chauhan · Helsinki, Finland</p>
+ </div>
+</footer>
+
+</body>
+</html>
